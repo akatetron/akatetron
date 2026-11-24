@@ -46,12 +46,14 @@ One **Active Directory attack chain** end to end — credential theft through to
 
 Built solo, end to end. The thread running through them: keep the user's data on the user's machine.
 
+Two are commercial or still in build, so their source is private — I am glad to walk through the code in a meeting.
+
 | Project | What it is |
 |---|---|
-| [**Aurum Jewelry Manager**](https://github.com/akatetron/arum) | Offline Windows desktop app for goldsmith workshops — gold and money ledgers, karigar job-workers, bag register, hallmark stamping, P&L and year-end. Exact decimal arithmetic throughout; ships as a signed installer with its own licence key-maker |
+| **Aurum Jewelry Manager** *(private source)* | Offline Windows desktop app for goldsmith workshops — gold and money ledgers, karigar job-workers, bag register, hallmark stamping, P&L and year-end. Exact decimal arithmetic throughout; ships as a signed installer with its own licence key-maker |
 | [**Flybook**](https://github.com/akatetron/flybook) · [flybookapp.in](https://flybookapp.in/) | Turn any PDF into an audiobook with neural voices, highlights and notes — models run **on the device**, no account, nothing uploaded. 45 unit + 18 browser tests |
 | [**Mr. Todo**](https://github.com/akatetron/mrtodo) | A "Personal Manager" task marketplace — one Expo / React Native codebase shipping to iOS, Android and web, with a Vite admin dashboard and Supabase row-level security |
-| [**Studio**](https://github.com/akatetron/whypay) | Local-first AI video production and repurposing — all processing on your own machine. *Early development, and the repo says so plainly* |
+| **Studio** *(private source)* | Local-first AI video production and repurposing — all processing on your own machine. *Early development, and the repo says so plainly* |
 | [**QBOFlow**](https://github.com/akatetron/QBOFlow) · [app](https://akatetron.github.io/QBOFlow/) | Convert bank-statement CSVs to QuickBooks `.QBO` files 100% in the browser — zero uploads, no backend |
 
 ---
