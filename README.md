@@ -1,85 +1,102 @@
 <h1 align="center">Chayan Panchal</h1>
-<p align="center"><b>SOC Analyst · Blue Team · Detection &amp; Response</b></p>
+<p align="center"><b>SOC Analyst · Detection Engineering · DFIR</b></p>
 
 <p align="center">
   <img src="https://img.shields.io/badge/HTB-CDSA%20Certified-9FEF00?style=flat-square&logo=hackthebox&logoColor=black" alt="HTB CDSA">
+  <img src="https://img.shields.io/badge/SOC%20Analyst%20Path-18%2F18-9FEF00?style=flat-square&logo=hackthebox&logoColor=black" alt="SOC Analyst Path 18/18">
   <img src="https://img.shields.io/badge/Google-Cybersecurity%20Certificate-4285F4?style=flat-square&logo=google&logoColor=white" alt="Google Cybersecurity">
-  <img src="https://img.shields.io/badge/Focus-Detection%20Engineering-1f6feb?style=flat-square" alt="Detection Engineering">
-  <a href="https://www.linkedin.com/in/chayan-panchal-354909255"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-  <a href="https://app.hackthebox.com/profile/overview"><img src="https://img.shields.io/badge/HackTheBox-Profile-9FEF00?style=flat-square&logo=hackthebox&logoColor=black" alt="HackTheBox"></a>
+  <a href="https://www.linkedin.com/in/chayanpanchal"><img src="https://img.shields.io/badge/LinkedIn-chayanpanchal-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="https://academy.hackthebox.com/achievement/badge/de728e19-b659-11f1-82d1-bea50ffe6cb4"><img src="https://img.shields.io/badge/HTB-DarkHexReaper-9FEF00?style=flat-square&logo=hackthebox&logoColor=black" alt="HTB profile"></a>
 </p>
 
 <p align="center">
-HTB CDSA–certified SOC analyst focused on <b>detection engineering, threat hunting and incident response</b>.<br>
-Open to <b>Tier&nbsp;1 SOC / Blue Team</b> roles in the <b>EU</b> <i>(sponsorship required)</i>, <b>India</b> and <b>Canada</b>.
+An analyst never watches the attack happen. You arrive afterwards, with fragments,<br>
+and work out what the machine was doing when nobody was looking.
+</p>
+
+<p align="center">
+HTB CDSA–certified, five years of hands-on lab practice, and detections written in<br>
+<b>Sigma, KQL, SPL and Suricata</b> — each one shipped with the false positives it will generate.<br>
+Open to <b>Tier&nbsp;1 SOC / Blue Team</b> roles in the <b>EU</b> <i>(sponsorship required)</i>, <b>Canada</b> and <b>India</b>.
+</p>
+
+<p align="center">
+  <a href="https://akatetron.github.io/signal-over-noise/"><b>→ Read the portfolio</b></a>
 </p>
 
 ---
 
-## 🚀 Featured Projects
+## 🛡️ Security work
 
 ### [signal › over › noise](https://github.com/akatetron/signal-over-noise) · [live site](https://akatetron.github.io/signal-over-noise/)
 [![Validate detections](https://github.com/akatetron/signal-over-noise/actions/workflows/validate-detections.yml/badge.svg)](https://github.com/akatetron/signal-over-noise/actions/workflows/validate-detections.yml)
 
-My SOC analyst portfolio: **10 detection rules** (Sigma, KQL, SPL, Suricata) mapped to MITRE ATT&CK with false-positive and tuning notes, a **five-stage intrusion reconstruction** from Sysmon logs with a formal incident report, and **seven SIEM triage findings** with a documented disposition for each. Rules are validated automatically in CI.
+The portfolio. **10 detection rules** across Sigma, KQL, SPL and Suricata mapped to **12 MITRE ATT&CK techniques**, each with its false positives, tuning notes and escalation criteria. A **five-stage intrusion reconstructed** from raw Sysmon and Windows Security logs with no alert to start from, a **Tier 1 triage shift** with a written disposition for all seven findings, and **26 lab write-ups**. Rules are validated in CI on every push.
 
 ### [ad-detection-lab](https://github.com/akatetron/ad-detection-lab)
 [![detection-tests](https://github.com/akatetron/ad-detection-lab/actions/workflows/tests.yml/badge.svg)](https://github.com/akatetron/ad-detection-lab/actions/workflows/tests.yml)
 
-Detection engineering for one **Active Directory attack chain** — credential theft → lateral movement. **Six Sigma rules** with Microsoft Sentinel **KQL** and Splunk **SPL** conversions, each mapped to MITRE ATT&CK, with an offline test harness in CI. Five of the six are **validated against real public attack telemetry** (OTRF Security-Datasets) — e.g. the LSASS rule fired on the Mimikatz access and stayed quiet on 271 other LSASS opens in the same capture.
+One **Active Directory attack chain** end to end — credential theft through to lateral movement. **Six Sigma rules** with Microsoft Sentinel **KQL** and Splunk **SPL** conversions, plus a pytest harness in CI.
+
+**Five of the six fire on real captured attack telemetry** (public OTRF Security-Datasets), not synthetic fixtures. The LSASS rule fired on the Mimikatz access and **stayed quiet on 271 other LSASS opens in the same capture** — the false-positive number most rule repositories never publish.
 
 ---
 
-## 🧩 Other Things I've Built
+## 🔧 Software I've shipped
 
-A quick tour of range — privacy-first web apps and two published games, all built solo.
+Built solo, end to end. The thread running through them: keep the user's data on the user's machine.
 
 | Project | What it is |
 |---|---|
-| [**Flybook**](https://github.com/akatetron/flybook) · [site](https://flybookapp.in/) | Turn any PDF into an audiobook with neural voices, highlights and notes — fully on-device, no account, nothing uploaded |
+| [**Aurum Jewelry Manager**](https://github.com/akatetron/arum) | Offline Windows desktop app for goldsmith workshops — gold and money ledgers, karigar job-workers, bag register, hallmark stamping, P&L and year-end. Exact decimal arithmetic throughout; ships as a signed installer with its own licence key-maker |
+| [**Flybook**](https://github.com/akatetron/flybook) · [flybookapp.in](https://flybookapp.in/) | Turn any PDF into an audiobook with neural voices, highlights and notes — models run **on the device**, no account, nothing uploaded. 45 unit + 18 browser tests |
+| [**Mr. Todo**](https://github.com/akatetron/mrtodo) | A "Personal Manager" task marketplace — one Expo / React Native codebase shipping to iOS, Android and web, with a Vite admin dashboard and Supabase row-level security |
+| [**Studio**](https://github.com/akatetron/whypay) | Local-first AI video production and repurposing — all processing on your own machine. *Early development, and the repo says so plainly* |
 | [**QBOFlow**](https://github.com/akatetron/QBOFlow) · [app](https://akatetron.github.io/QBOFlow/) | Convert bank-statement CSVs to QuickBooks `.QBO` files 100% in the browser — zero uploads, no backend |
-| [**Mr. Todo**](https://github.com/akatetron/mrtodo) | A "Personal Manager" task marketplace — one Expo / React Native codebase shipping to iOS, Android and web |
-| [**DEEPCORE**](https://github.com/akatetron/deepcore-block-breaker) · [play](https://akatetron.itch.io/deepcore) | A block-breaking roguelite in the Ballz / Holedown lineage, with a real regression suite and a case study |
-| [**Karat**](https://github.com/akatetron/karat-idle-goldsmith) · [play](https://akatetron.itch.io/karat) | A self-contained HTML5 idle game — strike gold, hire artisans, reforge for permanent progress |
 
 ---
 
-## 🌐 Live Sites & Demos
+## 🎮 Games
 
-<p align="center">
-  <a href="https://flybookapp.in/"><img src="https://img.shields.io/badge/Flybook-flybookapp.in-1f6feb?style=for-the-badge" alt="Flybook"></a>
-  <a href="https://akatetron.github.io/QBOFlow/"><img src="https://img.shields.io/badge/QBOFlow-live%20app-2ea44f?style=for-the-badge" alt="QBOFlow"></a>
-  <a href="https://akatetron.github.io/signal-over-noise/"><img src="https://img.shields.io/badge/signal%20over%20noise-live%20site-6f42c1?style=for-the-badge" alt="signal over noise"></a>
-  <br>
-  <a href="https://akatetron.itch.io/deepcore"><img src="https://img.shields.io/badge/DEEPCORE-play%20on%20itch.io-fa5c5c?style=for-the-badge&logo=itchdotio&logoColor=white" alt="DEEPCORE"></a>
-  <a href="https://akatetron.itch.io/karat"><img src="https://img.shields.io/badge/Karat-play%20on%20itch.io-e5a823?style=for-the-badge&logo=itchdotio&logoColor=white" alt="Karat"></a>
-</p>
+Two published games, each with a written case study covering the design rationale, the bugs found and fixed, and the publishing strategy.
+
+| Game | Play | What it is |
+|---|---|---|
+| [**DEEPCORE — Drill to the Core**](https://github.com/akatetron/deepcore-block-breaker) | [▶ itch.io](https://akatetron.itch.io/deepcore) | A block-breaking roguelite in the Ballz / Holedown lineage: aim, release a stream of drones, drill as deep as you can before the strata reach the floor. Built with a dedicated debug pass and a real regression suite — [case study](https://github.com/akatetron/deepcore-block-breaker/blob/main/DEEPCORE-Case-Study.pdf) |
+| [**Karat — An Idle Goldsmith**](https://github.com/akatetron/karat-idle-goldsmith) | [▶ itch.io](https://akatetron.itch.io/karat) | A self-contained HTML5 idle game: strike gold at the bench, hire artisans, reforge the workshop for permanent progress. Reskins the genre around a craft I grew up around — [case study](https://github.com/akatetron/karat-idle-goldsmith/blob/main/Karat-Case-Study.pdf) |
 
 ---
 
-## 🧰 Tools &amp; Frameworks
+## 🧰 Tools & frameworks
 
 ![Splunk](https://img.shields.io/badge/Splunk-000000?style=flat-square&logo=splunk&logoColor=white)
 ![Elastic](https://img.shields.io/badge/Elastic-005571?style=flat-square&logo=elastic&logoColor=white)
 ![Microsoft Sentinel](https://img.shields.io/badge/Microsoft%20Sentinel-0078D4?style=flat-square&logo=microsoftazure&logoColor=white)
+![Wazuh](https://img.shields.io/badge/Wazuh-005C8A?style=flat-square)
 ![Wireshark](https://img.shields.io/badge/Wireshark-1679A7?style=flat-square&logo=wireshark&logoColor=white)
-![Suricata](https://img.shields.io/badge/Suricata%20%2F%20Snort-E4002B?style=flat-square)
+![Suricata](https://img.shields.io/badge/Suricata%20%2F%20Snort%203-E4002B?style=flat-square)
+![Zeek](https://img.shields.io/badge/Zeek-4B6B8C?style=flat-square)
 ![Sigma](https://img.shields.io/badge/Sigma-Detection%20as%20Code-f29111?style=flat-square)
+![YARA](https://img.shields.io/badge/YARA-00599C?style=flat-square)
 ![MITRE ATT&CK](https://img.shields.io/badge/MITRE-ATT%26CK-C8102E?style=flat-square)
 ![Sysmon](https://img.shields.io/badge/Sysmon-Windows%20Telemetry-0078D6?style=flat-square&logo=windows&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
 
 ---
 
-## 🎓 Certifications &amp; Training
+## 🎓 Certifications
 
-| Path | Status |
+| Credential | Status |
 |---|---|
-| **HTB CDSA** (Certified Defensive Security Analyst) | ✅ **Certified 22 Sep 2026** · `HTBCERT-88304FEA1D` |
-| Google Cybersecurity Professional Certificate | ✅ Certified · `GBEGPUJOSIJ7` |
-| BTL1 (Blue Team Level 1) | 📅 Planned |
+| **HTB Certified Defensive Security Analyst (CDSA)** | ✅ Certified **22 Sep 2026** · `HTBCERT-88304FEA1D` |
+| **HTB SOC Analyst job-role path** | ✅ Completed **18 / 18 modules** |
+| **Google Cybersecurity Professional Certificate** | ✅ Certified **Mar 2026** · `GBEGPUJOSIJ7` |
+| Blue Team Level 1 (BTL1) | 📅 Planned next |
+
+Five years on Hack The Box since 2021, verified by the **Half-Decade Hacksmith** badge. Academy profile [DarkHexReaper](https://academy.hackthebox.com/achievement/badge/de728e19-b659-11f1-82d1-bea50ffe6cb4) — Level 36, rank Skilled.
 
 ---
 
@@ -138,6 +155,12 @@ Worksheet-style exercises from "Assets, Threats, and Vulnerabilities" and "Detec
 ---
 
 <p align="center">
-  <b>Open to SOC Analyst / Blue Team roles — EU</b> <i>(sponsorship required)</i>, <b>India</b> and <b>Canada</b><br>
-  <a href="https://www.linkedin.com/in/chayan-panchal-354909255">LinkedIn</a> · <a href="https://app.hackthebox.com/profile/overview">HackTheBox</a>
+  <b>Open to SOC Analyst / Blue Team roles</b><br>
+  EU <i>(sponsorship required)</i> · Canada · India &nbsp;·&nbsp; available immediately
+</p>
+<p align="center">
+  <a href="https://akatetron.github.io/signal-over-noise/">Portfolio</a> ·
+  <a href="https://www.linkedin.com/in/chayanpanchal">LinkedIn</a> ·
+  <a href="https://academy.hackthebox.com/achievement/badge/de728e19-b659-11f1-82d1-bea50ffe6cb4">Hack The Box</a> ·
+  <a href="mailto:chayanpanchal11@gmail.com">chayanpanchal11@gmail.com</a>
 </p>
