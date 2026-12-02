@@ -35,13 +35,13 @@ body{margin:0;background:var(--bg);color:var(--fg);font-family:var(--sans);font-
   transition:background .2s ease,color .2s ease}
 a{color:inherit}
 :focus-visible{outline:2px solid var(--acc);outline-offset:3px;border-radius:3px}
-.wrap{max-width:1060px;margin:0 auto;padding:0 28px}
+.wrap{max-width:1320px;margin:0 auto;padding:0 32px}
 @media(max-width:700px){.wrap{padding:0 18px}}
 
 /* header */
 .hd{position:sticky;top:0;z-index:30;background:color-mix(in srgb,var(--bg) 85%,transparent);
   backdrop-filter:saturate(1.5) blur(12px);border-bottom:1px solid var(--bd)}
-.hd-in{max-width:1060px;margin:0 auto;padding:0 28px;height:54px;display:flex;align-items:center;
+.hd-in{max-width:1320px;margin:0 auto;padding:0 32px;height:56px;display:flex;align-items:center;
   justify-content:space-between;gap:18px}
 @media(max-width:700px){.hd-in{padding:0 18px}}
 .brand{display:flex;align-items:center;gap:9px;text-decoration:none;font-weight:600;font-size:14.5px;
@@ -78,7 +78,7 @@ h1{font-size:clamp(32px,4.4vw,46px);font-weight:650;line-height:1.1;letter-spaci
 .btn.p:hover{filter:brightness(1.09);color:var(--acc-fg)}
 
 /* stats */
-.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin:46px 0 0}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:48px 0 0}
 .stats div{background:var(--surf);border:1px solid var(--bd);border-radius:var(--r);padding:15px 16px}
 .stats dt{font-family:var(--mono);font-size:11px;letter-spacing:.07em;text-transform:uppercase;
   color:var(--dim);margin:0 0 8px}
@@ -95,7 +95,7 @@ h1{font-size:clamp(32px,4.4vw,46px);font-weight:650;line-height:1.1;letter-spaci
 .cnt{font-family:var(--mono);font-size:12px;color:var(--dim);background:var(--surf);
   border:1px solid var(--bd);border-radius:5px;padding:3px 9px}
 
-.rows{display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:12px;align-items:start}
+.rows{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:14px;align-items:start}
 .row{background:var(--surf);border:1px solid var(--bd);border-radius:var(--r);padding:20px 20px 18px;
   transition:border-color .16s,background .16s}
 .row:hover{border-color:var(--bd2);background:var(--surf2)}
@@ -132,7 +132,7 @@ body::after{
              radial-gradient(ellipse 52% 40% at 88% 2%,var(--glow2),transparent 60%)}
 
 /* ---------- hero panel ---------- */
-.hero-g{display:grid;grid-template-columns:minmax(0,1fr) 392px;gap:52px;align-items:start}
+.hero-g{display:grid;grid-template-columns:minmax(0,1fr) 440px;gap:64px;align-items:start}
 @media(max-width:980px){.hero-g{grid-template-columns:1fr;gap:36px}}
 .panel{background:var(--surf);border:1px solid var(--bd);border-radius:10px;overflow:hidden;
   box-shadow:0 18px 44px -24px rgba(0,0,0,.55)}
@@ -155,6 +155,15 @@ body::after{
   border-top:1px solid var(--bd);font-family:var(--mono);font-size:11px;color:var(--dim)}
 @media(prefers-reduced-motion:reduce){.p-list li{animation:none}}
 
+/* ---------- credentials / tooling band ---------- */
+.facts{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;padding:58px 0 0}
+@media(max-width:940px){.facts{grid-template-columns:1fr}}
+.fact{background:var(--surf);border:1px solid var(--bd);border-radius:var(--r);padding:20px 20px 16px}
+.fact h2{font-family:var(--mono);font-size:11px;letter-spacing:.09em;text-transform:uppercase;
+  color:var(--acc);margin:0 0 15px;font-weight:500}
+.fact dl{margin:0;display:grid;gap:12px}
+.fact dt{font-size:14px;font-weight:600;letter-spacing:-.01em;margin:0 0 2px}
+.fact dd{margin:0;font-size:13px;color:var(--mid);line-height:1.5}
 footer{margin-top:88px;border-top:1px solid var(--bd);padding:24px 0 54px}
 .fin{display:flex;flex-wrap:wrap;gap:12px 24px;justify-content:space-between;align-items:center;
   font-size:13.5px;color:var(--dim)}
@@ -193,6 +202,8 @@ footer{margin-top:88px;border-top:1px solid var(--bd);padding:24px 0 54px}
    </div>
     <dl class="stats"><div><dt>Detection rules</dt><dd>10</dd></div><div><dt>ATT&amp;CK techniques</dt><dd>12</dd></div><div><dt>Shipped projects</dt><dd>07</dd></div><div><dt>Built solo</dt><dd>All</dd></div></dl>
   </section>
+
+  <section class="facts" aria-label="Credentials and tooling"><article class="fact"><h2>Certifications</h2><dl><div><dt>HTB Certified Defensive Security Analyst</dt><dd>Sep 2026 · HTBCERT-88304FEA1D</dd></div><div><dt>SOC Analyst Job-Role Path, HTB Academy</dt><dd>Completed 18 / 18 modules</dd></div><div><dt>Google Cybersecurity Professional Certificate</dt><dd>Mar 2026 · Coursera</dd></div></dl></article><article class="fact"><h2>Hands-on</h2><dl><div><dt>SIEM &amp; triage</dt><dd>Splunk (SPL), alert triage, phishing analysis</dd></div><div><dt>Telemetry</dt><dd>Windows event logs, Sysmon, timeline reconstruction</dd></div><div><dt>Rule writing</dt><dd>Sigma, KQL, MITRE ATT&amp;CK mapping</dd></div><div><dt>Scripting</dt><dd>Python, PowerShell, Bash, SQL</dd></div></dl></article><article class="fact"><h2>Lab-proven</h2><dl><div><dt>Platforms</dt><dd>Elastic / Kibana, Microsoft Sentinel, Wazuh</dd></div><div><dt>Network</dt><dd>Suricata, Snort 3, Zeek, Wireshark, JA3</dd></div><div><dt>Adversary</dt><dd>Active Directory attack and defence, YARA</dd></div><div><dt>Practice</dt><dd>5 years of Hack The Box labs · 26 written up</dd></div></dl></article></section>
   
   <section id="security" class="sec">
     <div class="sh">
