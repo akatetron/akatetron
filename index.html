@@ -17,6 +17,7 @@
   --bg:#0a0e13; --surf:#111822; --surf2:#161f2b; --bd:#1d2834; --bd2:#2a3747;
   --fg:#e7edf5; --mid:#9aabbf; --dim:#7d90a6;
   --acc:#4c8dff; --acc-btn:#2563eb; --acc-fg:#ffffff; --live:#3fb950; --quiet:#7d90a6;
+  --grid:rgba(120,150,190,.07); --glow:rgba(76,141,255,.13); --glow2:rgba(63,185,80,.07);
   --sans:"Inter",-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;
   --mono:"JetBrains Mono",ui-monospace,SFMono-Regular,Menlo,monospace;
   --r:7px;
@@ -25,6 +26,7 @@
   --bg:#fbfcfe; --surf:#ffffff; --surf2:#f5f8fb; --bd:#e3e9f0; --bd2:#cdd7e3;
   --fg:#0c131c; --mid:#4a5a6e; --dim:#5b6b80;
   --acc:#0b5fd0; --acc-btn:#0b5fd0; --live:#116329; --quiet:#5b6b80;
+  --grid:rgba(40,70,110,.07); --glow:rgba(11,95,208,.09); --glow2:rgba(17,99,41,.05);
 }
 *{box-sizing:border-box}
 html{-webkit-text-size-adjust:100%}
@@ -57,14 +59,14 @@ a{color:inherit}
 .i-l{display:none} :root[data-theme="light"] .i-d{display:none} :root[data-theme="light"] .i-l{display:block}
 
 /* hero */
-.hero{padding:88px 0 60px}
+.hero{padding:64px 0 52px}
 .tagline{display:inline-flex;align-items:center;gap:8px;font-family:var(--mono);font-size:12px;
   letter-spacing:.02em;color:var(--mid);background:var(--surf);border:1px solid var(--bd);
   border-radius:999px;padding:5px 13px;margin:0 0 24px}
 .tagline i{width:6px;height:6px;border-radius:50%;background:var(--live);flex:none;
   box-shadow:0 0 0 3px color-mix(in srgb,var(--live) 22%,transparent)}
-h1{font-size:clamp(34px,5.2vw,54px);font-weight:650;line-height:1.08;letter-spacing:-.032em;
-  margin:0 0 18px;max-width:17ch}
+h1{font-size:clamp(32px,4.4vw,46px);font-weight:650;line-height:1.1;letter-spacing:-.03em;
+  margin:0 0 16px;max-width:19ch}
 .lede{font-size:17.5px;line-height:1.62;color:var(--mid);max-width:62ch;margin:0}
 .lede b{color:var(--fg);font-weight:600}
 .cta{display:flex;flex-wrap:wrap;gap:10px;margin-top:30px}
@@ -84,7 +86,7 @@ h1{font-size:clamp(34px,5.2vw,54px);font-weight:650;line-height:1.08;letter-spac
 @media(max-width:720px){.stats{grid-template-columns:1fr 1fr}}
 
 /* sections */
-.sec{padding:74px 0 0}
+.sec{padding:62px 0 0}
 .sh{display:grid;grid-template-columns:auto 1fr auto;gap:16px;align-items:start;
   padding-bottom:18px;border-bottom:1px solid var(--bd);margin-bottom:20px}
 .sn{font-family:var(--mono);font-size:12px;color:var(--acc);padding-top:5px;font-weight:500}
@@ -117,6 +119,42 @@ h1{font-size:clamp(34px,5.2vw,54px);font-weight:650;line-height:1.08;letter-spac
   text-decoration:none;padding:4px 0}
 .lk a:hover{text-decoration:underline;text-underline-offset:3px}
 
+/* ---------- background: fine grid + a soft blue glow behind the hero ---------- */
+body::before,body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:-1}
+body::before{
+  background-image:linear-gradient(var(--grid) 1px,transparent 1px),
+                   linear-gradient(90deg,var(--grid) 1px,transparent 1px);
+  background-size:52px 52px;
+  -webkit-mask-image:radial-gradient(ellipse 110% 70% at 50% 0%,#000 35%,transparent 78%);
+  mask-image:radial-gradient(ellipse 110% 70% at 50% 0%,#000 35%,transparent 78%)}
+body::after{
+  background:radial-gradient(ellipse 70% 48% at 22% -4%,var(--glow),transparent 62%),
+             radial-gradient(ellipse 52% 40% at 88% 2%,var(--glow2),transparent 60%)}
+
+/* ---------- hero panel ---------- */
+.hero-g{display:grid;grid-template-columns:minmax(0,1fr) 392px;gap:52px;align-items:start}
+@media(max-width:980px){.hero-g{grid-template-columns:1fr;gap:36px}}
+.panel{background:var(--surf);border:1px solid var(--bd);border-radius:10px;overflow:hidden;
+  box-shadow:0 18px 44px -24px rgba(0,0,0,.55)}
+.p-top{display:flex;align-items:center;gap:10px;padding:10px 14px;border-bottom:1px solid var(--bd);
+  background:var(--surf2)}
+.p-dots{display:flex;gap:5px}
+.p-dots i{width:8px;height:8px;border-radius:50%;background:var(--bd2)}
+.p-name{font-family:var(--mono);font-size:12px;color:var(--mid)}
+.p-cnt{margin-left:auto;font-family:var(--mono);font-size:11px;color:var(--dim)}
+.p-list{list-style:none;margin:0;padding:6px 0}
+.p-list li{display:grid;grid-template-columns:1fr auto auto;gap:10px;align-items:center;
+  padding:7px 14px;font-family:var(--mono);font-size:11.5px;
+  animation:fin .5s var(--d,0ms) both ease-out}
+.p-list li:hover{background:var(--surf2)}
+@keyframes fin{from{opacity:0;transform:translateY(5px)}to{opacity:1;transform:none}}
+.rn{color:var(--fg);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.rl{color:var(--dim);font-size:10.5px}
+.rt{color:var(--acc);font-size:10.5px;white-space:nowrap}
+.p-foot{display:flex;justify-content:space-between;gap:10px;padding:10px 14px;
+  border-top:1px solid var(--bd);font-family:var(--mono);font-size:11px;color:var(--dim)}
+@media(prefers-reduced-motion:reduce){.p-list li{animation:none}}
+
 footer{margin-top:88px;border-top:1px solid var(--bd);padding:24px 0 54px}
 .fin{display:flex;flex-wrap:wrap;gap:12px 24px;justify-content:space-between;align-items:center;
   font-size:13.5px;color:var(--dim)}
@@ -134,6 +172,8 @@ footer{margin-top:88px;border-top:1px solid var(--bd);padding:24px 0 54px}
 
 <div class="wrap">
   <section class="hero">
+   <div class="hero-g">
+    <div class="hero-t">
     <p class="tagline"><i></i>Open to SOC and detection roles</p>
     <h1>I read logs for a living, and I ship things.</h1>
     <p class="lede"><b>HTB Certified Defensive Security Analyst.</b> I write detections in Sigma, KQL, SPL and Suricata, and reconstruct intrusions from raw event logs. Everything else here is what I have built — products with real users, and two games published on itch.io.</p>
@@ -142,6 +182,15 @@ footer{margin-top:88px;border-top:1px solid var(--bd);padding:24px 0 54px}
       <a class="btn" href="https://akatetron.github.io/signal-over-noise/contact/">Get in touch</a>
       <a class="btn" href="https://github.com/akatetron">GitHub</a>
     </div>
+    </div>
+    
+      <aside class="panel" aria-label="Detection rules">
+        <div class="p-top"><span class="p-dots"><i></i><i></i><i></i></span>
+          <span class="p-name">detections</span><span class="p-cnt">10 rules</span></div>
+        <ul class="p-list"><li style="--d:0ms"><span class="rn">LSASS memory access</span><span class="rl">Sigma</span><span class="rt">T1003.001</span></li><li style="--d:90ms"><span class="rn">Parent PID spoofing</span><span class="rl">Sigma</span><span class="rt">T1134.004</span></li><li style="--d:180ms"><span class="rn">DLL search-order hijacking</span><span class="rl">Sigma</span><span class="rt">T1574.001</span></li><li style="--d:270ms"><span class="rn">WMI lateral movement</span><span class="rl">Sigma</span><span class="rt">T1047 · T1021.003</span></li><li style="--d:360ms"><span class="rn">Shadow copy deletion</span><span class="rl">Sigma</span><span class="rt">T1490</span></li><li style="--d:450ms"><span class="rn">Disabled-account logon</span><span class="rl">KQL</span><span class="rt">T1078</span></li><li style="--d:540ms"><span class="rn">Service-account RDP usage</span><span class="rl">KQL</span><span class="rt">T1021.001</span></li><li style="--d:630ms"><span class="rn">Password spraying</span><span class="rl">KQL</span><span class="rt">T1110.003</span></li><li style="--d:720ms"><span class="rn">Privileged-group changes</span><span class="rl">SPL</span><span class="rt">T1098</span></li><li style="--d:810ms"><span class="rn">C2 beaconing</span><span class="rl">Suricata</span><span class="rt">T1071 · T1573</span></li></ul>
+        <div class="p-foot"><span>4 platforms</span><span>12 ATT&amp;CK techniques</span></div>
+      </aside>
+   </div>
     <dl class="stats"><div><dt>Detection rules</dt><dd>10</dd></div><div><dt>ATT&amp;CK techniques</dt><dd>12</dd></div><div><dt>Shipped projects</dt><dd>07</dd></div><div><dt>Built solo</dt><dd>All</dd></div></dl>
   </section>
   
