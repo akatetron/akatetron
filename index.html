@@ -4,6 +4,10 @@
 <meta name="theme-color" content="#0a0e13">
 <title>Chayan Panchal — SOC analyst and builder</title>
 <meta name="description" content="HTB CDSA certified SOC analyst. Detection engineering in Sigma, KQL, SPL and Suricata, plus shipped products and two published games.">
+<meta property="og:image" content="https://akatetron.github.io/akatetron/assets/og-card.png">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://akatetron.github.io/akatetron/assets/og-card.png">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Chayan Panchal — SOC analyst and builder">
 <meta property="og:description" content="Detection engineering, incident investigations, shipped products and two published games.">
@@ -95,9 +99,10 @@ h1{font-size:clamp(32px,4.4vw,46px);font-weight:650;line-height:1.1;letter-spaci
 .cnt{font-family:var(--mono);font-size:12px;color:var(--dim);background:var(--surf);
   border:1px solid var(--bd);border-radius:5px;padding:3px 9px}
 
-.rows{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:14px;align-items:start}
+.rows{display:flex;flex-wrap:wrap;gap:14px;align-items:flex-start}
+.row{flex:1 1 380px;min-width:min(300px,100%)}
 .row{background:var(--surf);border:1px solid var(--bd);border-radius:var(--r);padding:20px 20px 18px;
-  transition:border-color .16s,background .16s}
+  transition:border-color .16s,background .16s;display:flex;flex-direction:column}
 .row:hover{border-color:var(--bd2);background:var(--surf2)}
 .rh{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin-bottom:3px}
 .rh h3{font-size:16.5px;font-weight:650;letter-spacing:-.016em;margin:0;line-height:1.3}
@@ -112,9 +117,10 @@ h1{font-size:clamp(32px,4.4vw,46px);font-weight:650;line-height:1.1;letter-spaci
 .note{font-size:13.5px;color:var(--dim);line-height:1.6;margin:0 0 13px;padding:11px 13px;
   background:var(--bg);border:1px solid var(--bd);border-radius:6px}
 .stack{display:flex;flex-wrap:wrap;gap:6px;list-style:none;padding:0;margin:0 0 15px}
+.row > .stack:last-child{margin-bottom:0}
 .stack li{font-family:var(--mono);font-size:11px;color:var(--dim);background:var(--surf2);
   border:1px solid var(--bd);border-radius:4px;padding:2px 8px}
-.lk{display:flex;flex-wrap:wrap;gap:16px}
+.lk{display:flex;flex-wrap:wrap;gap:16px;padding-top:2px}
 .lk a{display:inline-flex;align-items:center;gap:5px;font-size:13.5px;font-weight:500;color:var(--acc);
   text-decoration:none;padding:4px 0}
 .lk a:hover{text-decoration:underline;text-underline-offset:3px}
@@ -169,6 +175,8 @@ footer{margin-top:88px;border-top:1px solid var(--bd);padding:24px 0 54px}
   font-size:13.5px;color:var(--dim)}
 .fin a{color:var(--mid);text-decoration:none;padding:4px 0}
 .fin a:hover{color:var(--acc)}
+.fin .mail{font-family:var(--mono);font-size:13px;color:var(--acc)}
+.fin .fl{display:flex;gap:18px;flex-wrap:wrap}
 </style></head><body>
 
 <header class="hd"><div class="hd-in">
@@ -340,9 +348,9 @@ footer{margin-top:88px;border-top:1px solid var(--bd);padding:24px 0 54px}
 </div>
 
 <footer><div class="wrap fin">
-  <a href="https://akatetron.github.io/signal-over-noise/contact/">Get in touch</a>
+  <a class="mail" href="mailto:chayanpanchal11@gmail.com">chayanpanchal11@gmail.com</a>
   <span>Built and maintained by Chayan Panchal</span>
-  <a href="https://github.com/akatetron">github.com/akatetron</a>
+  <span class="fl"><a href="https://akatetron.github.io/signal-over-noise/contact/">Contact</a><a href="https://akatetron.github.io/signal-over-noise/">Portfolio</a><a href="https://github.com/akatetron">GitHub</a></span>
 </div></footer>
 <script>(function(){var r=document.documentElement,k='theme';
 try{var s=localStorage.getItem(k);if(s)r.setAttribute('data-theme',s);}catch(e){}
